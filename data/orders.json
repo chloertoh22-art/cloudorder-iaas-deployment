@@ -1,0 +1,29 @@
+{
+  "nextId": 5,
+  "orders": [
+    {
+      "id": 1,
+      "customer": "Ahmad Faiz (Branch 1)",
+      "item": "Blood Test & Lipid Panel",
+      "quantity": 1,
+      "status": "New",
+      "created_at": "2026-12-08T10:18:40.120Z"
+    },
+    {
+      "id": 2,
+      "customer": "Siti Nurhaliza (Branch 2)",
+      "item": "Influenza Vaccination",
+      "quantity": 2,
+      "status": "In progress",
+      "created_at": "2026-12-08T10:19:13.122Z"
+    },
+    {
+      "id": 3,
+      "customer": "Dr. Tan Clinic Stock (Branch 1)",
+      "item": "Paracetamol 500mg Box (100s)",
+      "quantity": 5,
+      "status": "Done",
+      "created_at": "2026-12-08T10:19:54.216Z"
+    }
+  ]
+}
